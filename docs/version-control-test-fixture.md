@@ -24,3 +24,4 @@ history displays. The entries are test data, not a record of project work.
 - Synthetic test entry 3 (2026-11-26): Clarify synthetic timestamp usage.
 - Synthetic test entry 4 (2026-11-26): Complete version-control test entries.
 - Synthetic test entry 1 (2024-12-09): Document historical data-source assumptions.
+- Synthetic test entry 2 (2024-12-09): Record initial notebook workflow test.
