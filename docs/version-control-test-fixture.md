@@ -1,0 +1,6 @@
+# Synthetic Version-Control Test Fixture
+
+This document contains synthetic entries for testing local version-control
+history displays. The entries are test data, not a record of project work.
+
+- Synthetic test entry 1 (2026-03-10): Document installation prerequisites.
