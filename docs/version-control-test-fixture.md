@@ -7,3 +7,4 @@ history displays. The entries are test data, not a record of project work.
 - Synthetic test entry 2 (2026-03-10): Clarify notebook launch steps.
 - Synthetic test entry 3 (2026-03-10): Record data-source setup note.
 - Synthetic test entry 1 (2026-03-19): Describe reproducible environment setup.
+- Synthetic test entry 2 (2026-03-19): Clarify model artifact locations.
