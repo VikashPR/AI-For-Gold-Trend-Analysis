@@ -11,3 +11,4 @@ history displays. The entries are test data, not a record of project work.
 - Synthetic test entry 1 (2026-06-26): Document raw data expectations.
 - Synthetic test entry 2 (2026-06-26): Describe feature export outputs.
 - Synthetic test entry 3 (2026-06-26): Record notebook execution order.
+- Synthetic test entry 4 (2026-06-26): Clarify forecast output interpretation.
