@@ -14,3 +14,4 @@ history displays. The entries are test data, not a record of project work.
 - Synthetic test entry 4 (2026-06-26): Clarify forecast output interpretation.
 - Synthetic test entry 1 (2026-11-21): Document validation checks.
 - Synthetic test entry 2 (2026-11-21): Add model evaluation glossary note.
+- Synthetic test entry 1 (2026-11-24): Clarify dependency installation note.
