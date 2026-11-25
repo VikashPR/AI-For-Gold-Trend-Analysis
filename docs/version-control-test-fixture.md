@@ -18,3 +18,4 @@ history displays. The entries are test data, not a record of project work.
 - Synthetic test entry 2 (2026-11-24): Document visualization outputs.
 - Synthetic test entry 3 (2026-11-24): Record data refresh reminder.
 - Synthetic test entry 1 (2026-11-25): Document prediction limitations.
+- Synthetic test entry 2 (2026-11-25): Clarify saved model format note.
