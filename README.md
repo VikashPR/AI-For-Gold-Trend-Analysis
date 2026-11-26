@@ -281,10 +281,15 @@ All visualizations are saved in `images/visualizations/`.
 
 3. **Install dependencies**:
    ```bash
-   pip install -r requirements.txt --upgrade
+   pip install -r requirements.txt
    ```
 
-4. **Verify installation**:
+4. **Install Jupyter** (needed only to run the notebook):
+   ```bash
+   pip install jupyter
+   ```
+
+5. **Verify installation**:
    ```bash
    python -c "import tensorflow as tf; print(f'TensorFlow version: {tf.__version__}')"
    ```
@@ -307,6 +312,8 @@ Execute cells sequentially to:
 - Train the LSTM model
 - Generate predictions and visualizations
 - Save trained model and artifacts
+
+The notebook downloads GC=F historical data from Yahoo Finance, so an internet connection is required when fetching data. Install Jupyter separately as described above; it is not included in `requirements.txt`.
 
 #### Option 2: Python Script
 
@@ -519,5 +526,4 @@ For questions, suggestions, or collaboration opportunities, please open an issue
 ---
 
 **Last Updated**: July 2026
-
 
